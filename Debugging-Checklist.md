@@ -1,12 +1,13 @@
 # Test Checklist
 
 ## Bootup
- 1. Uninstall existing version
- 1. Load Extension.
- 1. Inspect service worker:
-  * Eight files successfully loaded
-  * volumeOutline.json unpacked
-  * userInitialData.json unpacked & user variables set
+  1. Uninstall existing version.
+  1. Load Extension.
+  1. Inspect service worker (browse: 'chrome://extensions/'; click 'Details'; click 'service worker'):
+    * Eight files successfully loaded
+    * volumeOutline.json unpacked
+    * userInitialData.json unpacked & user variables set
+##
 ## Popup
  1. Confirm default settings:
     * Version (should match manifest & \README.md)
