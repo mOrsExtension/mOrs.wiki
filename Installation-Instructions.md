@@ -1,4 +1,4 @@
-## Installation instructions (Chrome/Edge)
+# Chrome/Edge
 
 * Navigate to <https://github.com/mOrsExtension/mOrs>
 * From green "Code" button > "Download Zip"
