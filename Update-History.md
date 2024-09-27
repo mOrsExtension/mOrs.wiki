@@ -1,5 +1,12 @@
 # Updates
 
+## Version 0.9.2
+ * Bug fixes & cleanup
+ * Added page mutation observation so page navigation works consistently
+
+## Version 0.9.1
+ * Added annotations to bottom of ORS
+
 ## Version 0.9.0
 
  * Migrated to new gitHub page
