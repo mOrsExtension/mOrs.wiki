@@ -4,20 +4,20 @@
  1. Uninstall existing version.
  1. Load Extension.
  1. Inspect service worker (browse: `chrome://extensions/`; click `Details`; click `service worker`):
-    * Eight files successfully loaded
-    * volumeOutline.json unpacked
+    * Seven files successfully loaded
     * userInitialData.json unpacked & user variables set
 
-## Inspect page (omnibox type `ors 96`):
+## Load simple chapter (omnibox type `ors 96`):
  1. Confirm navigation ('https://www.oregonlegislature.gov/bills_laws/ors/ors096.html#96')
- 1. Confirm 'Volume 3, Title 3, Chapter 96: Line and Partition Fences')
+ 1. Confirm 'Volume 3, Title 3, Chapter 96: Line and Partition Fences' & '[2023 EDITION]'
  1. Confirm 'open & highlighted volume, title & chapter'
- 1. Confirm TOC
+ 1. Confirm TOC exists
+ 1. Confirm no error messages in service worker
 
 ## Popup
  1. Confirm default settings:
     * Version (should match manifest & \README.md)
-    * Display mode: Dark
+    * Display mode: Dark (popup should also be dark mode)
     * Session lookup source: Ore. Leg.
     * Checkboxes:
       * true (show repealed)
@@ -26,10 +26,17 @@
       * false (collapse by default)
       * true (show menu button)
       * false (show volume)
-      * true (show TOC)
+ 1. Toggle each checkbox twice. For each:
+      * Confirm operation changes and changes back on page
+      * Confirm service worker shows "stored user data" & no errors
+  1. Keep one changed.
+ 1. Close and reopen popup.
+ 1. Confirm that checkmark status stayed saved.
+ 1. Reload page (ORS 96).
+ 1. Confirm that changed checkmark status implemented.
+ 1. Confirm no errors on service worker
 
-1. Inspect service worker (right click -> `inspect`; select `console`):
-    * No errors
+
     * Seven items retrieved from from storage
     * Successful webResources calls
 1. Chapter/section input `90` -> `Launch`
