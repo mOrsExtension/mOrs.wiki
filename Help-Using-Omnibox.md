@@ -1,6 +1,6 @@
 # Search Help
 
-Something went wrong when you tried to use the omnibox (search bar) or mORS popup to search with mORS (for Oregon Revised Statutes), so you ended up here.
+Something may have gone wrong when you tried to use the omnibox (search bar) to search with mORS, or you pressed the help button: so you ended up here.
 
 ## Valid Searches
 
@@ -52,4 +52,4 @@ If something seems broken, email <mORS.Development@gmail.com> or post an issue t
 
 `**` Session law on the [Oregon Legislature website](https://www.oregonlegislature.gov/bills_laws/Pages/Oregon-Laws.aspx) currently goes back to 1999.
 
-Last updated: 9/20/2024
+Last updated: 9/27/2024
