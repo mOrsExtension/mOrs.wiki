@@ -7,7 +7,8 @@
     * Seven files successfully loaded
     * userInitialData.json unpacked & user variables set
 
-## Load simple chapter (omnibox type `ors 96`):
+## Load simple chapter 
+ 1. In omnibox (F6) type `ors 96`; enter.
  1. Confirm navigation ('https://www.oregonlegislature.gov/bills_laws/ors/ors096.html#96')
  1. Confirm 'Volume 3, Title 3, Chapter 96: Line and Partition Fences' & '[2023 EDITION]'
  1. Confirm 'open & highlighted volume, title & chapter'
@@ -15,6 +16,7 @@
  1. Confirm no error messages in service worker
 
 ## Popup
+ 1. Locate popup in extensions (puzzle piece) menu & pin to toolbar.
  1. Confirm default settings:
     * Version (should match manifest & \README.md)
     * Display mode: Dark (popup should also be dark mode)
@@ -36,47 +38,53 @@
  1. Confirm that changed checkmark status implemented.
  1. Confirm no errors on service worker
 
+## Complex chapter functions (omnibox `ors 90.675`)
+1. Confirm correct section is aligned at top of screen under Heading and (subheading)
+1. Confirm no errors on service worker
 
-    * Seven items retrieved from from storage
-    * Successful webResources calls
-1. Chapter/section input `90` -> `Launch`
-    * Load time < 2 seconds
-    * Popup in lower right
-    * Dark theme
-    * Quick scan top to bottom for sanity
-1. Inspect service worker:
-    * No errors
+1. (Back in ORS 90) Check Main Body:
+    * From TOC, click `90.425`
+    * Confirm Top Heading `LANDLORD REMEDIES`
+    * Hover, collapse & expand via heading button
+    * Check ORS 90.425 (10)(a)(B) & confirm nested indentation on paragraphs (a) through sub-sub-sub paragraph (a)(B)(i)(I) 
+    * Check source note in text & ctrl-click source note for `2001 c.44`
+        * Confirm navigation in new tab (`Chapter 44 Oregon Laws 2001 / HB 2031`)
+        * Close tab
+    * Scroll down to 90.453 (3) form
+        * Confirm form Div top & bottom (no form ending mend line)
+
+## Heading and Table of Contents
 1. (On ORS 90 page) Check Top Heading:
     * In rectangular box, width set to max line:
     * Volume: `Volume 3`
     * Title: `Title 10: Property Rights and Transactions`
     * Chapter: `Chapter 90: Residential Landlord and Tenant`
     * Edition: `Oregon Revised Statutes (2021 Edition)`
-1. Check Table of Contents:
-    * Two/three columns
+1. Scroll up to Table of Contents:
     * (Begins) ~16pt `GENERAL PROVISIONS`
     * (followed by) ~12pt `90.100 Definitions`
     * (followed by) ~14pt ***italic `(Temporary provisions relating to COVID-19...)`***
     * (later) ~16pt `MANUFACTURED DWELLING PARKS AND MARINAS`
     * (followed by:) ~14pt not italic `(General Provisions)`
     * (TOC ends with) `90.875 Remedy for failure to give notice`
-    * (followed by) End of 2px box; new 2px box starting `GENERAL PROVISIONS`
+    * (followed by) closing one 2px box; opening new 2px box starting `GENERAL PROVISIONS`
+
+
+1. Source Notes:
+
+####
 1. (Detour) Navigate to ORS chapter 458
     * (TOC ends with)  `458.740 Project Facilitation`
     * (followed by) closed TOC box & burnt sections for 458.005 through 458.065
     * (followed by) new box for COMMUNITY-BASED HOUSING DEVELOPMENT
     * Close tab
-1. (Back in ORS 90) Check Main Body:
-    * From TOC, click `90.425`
-    * Top Heading `LANDLORD REMEDIES`
-    * Hover, collapse & expand via heading button
-    * Toggle full width/reading mode from hovered button
-    * Check ORS 90.425 (10) and (sub-sub-sub) paragraph indentation levels
-    * Check source note in text & ctrl-click source note for `2001 c.44`
-        * Confirm navigation in new tab (`Chapter 44 Oregon Laws 2001 / HB 2031`)
-        * Close tab
-    * Scroll to 90.453 (3) form
-        * Confirm form Div top & bottom (no form ending mend line)
+
+
+1. Floating menu button:
+    * Toggle full width/reading mode back & forth - confirm expected behavior
+    * Toggle collapse all and expand all - 
+
+
         * Confirm form headings are formatted bold & heading color
         * Confirm text in parenthesis (`Signature of party...`) and underlines are normal/unformatted
         * Confirm form closes before sub (4) to (7)
