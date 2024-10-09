@@ -1,5 +1,9 @@
 # Updates
 
+## Version 0.9.3
+ * Fixes TOC on chapters with abbreviated titles
+ * Fixes navigation from search bar for session law (e.g. `ors 2023 c.123`)
+
 ## Version 0.9.2
  * Bug fixes & cleanup
  * Added page mutation observation so page navigation works consistently
