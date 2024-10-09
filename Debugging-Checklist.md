@@ -38,24 +38,23 @@
  1. Confirm that changed checkmark status implemented.
  1. Confirm no errors on service worker
 
-## Complex chapter functions (omnibox `ors 90.675`)
+## Complex chapter 
+1. In omnibox (search bar) enter `ors 90.675`
 1. Confirm correct section is aligned at top of screen under Heading and (subheading)
 1. Confirm no errors on service worker
-
-1. (Back in ORS 90) Check Main Body:
-    * From TOC, click `90.425`
+1. From TOC, click `90.425`
+    * Confirm navigation as expected
     * Confirm Top Heading `LANDLORD REMEDIES`
-    * Hover, collapse & expand via heading button
-    * Check ORS 90.425 (10)(a)(B) & confirm nested indentation on paragraphs (a) through sub-sub-sub paragraph (a)(B)(i)(I) 
-    * Check source note in text & ctrl-click source note for `2001 c.44`
-        * Confirm navigation in new tab (`Chapter 44 Oregon Laws 2001 / HB 2031`)
-        * Close tab
-    * Scroll down to 90.453 (3) form
-        * Confirm form div top & bottom:
-        * I.e. No form ending mend line, form does not carry through (4)
+1. Hover, collapse & expand via heading button (hover & click on leadline)
+1. Check ORS 90.425 (10)(a)(B) & confirm nested indentation on paragraphs (a) through sub-sub-sub paragraph (a)(B)(i)(I) 
+1. Check source note in text & ctrl-click source note for `2001 c.44`
+    * Confirm navigation in new tab (`Chapter 44 Oregon Laws 2001 / HB 2031`)
+    * Close tab
+1. Scroll down to 90.453 (3) form
+    * Confirm form div top & bottom:
+    * I.e. No form ending mend line, form does not carry through (4)
 
 ## Table of Contents
-
 1. Scroll up to Table of Contents:
     * (Begins) ~16pt `GENERAL PROVISIONS`
     * (followed by) ~12pt `90.100 Definitions`
@@ -74,7 +73,7 @@
        * Switch to Hein; confirm that all have Hein link
        * Switch to both; check pre and post 1999 link.
 
-##Floating menu button:
+## Floating menu button:
  1. Toggle full width/reading mode back & forth - confirm expected behavior
  1. Toggle collapse all and expand all - confirm expected behavior
  1. Click `Previous Chapter`; after load `Next Chapter` 2x. Then `Previous Chapter` once more. 
