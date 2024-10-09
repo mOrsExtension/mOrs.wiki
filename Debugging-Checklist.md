@@ -51,27 +51,35 @@
         * Confirm navigation in new tab (`Chapter 44 Oregon Laws 2001 / HB 2031`)
         * Close tab
     * Scroll down to 90.453 (3) form
-        * Confirm form Div top & bottom (no form ending mend line)
+        * Confirm form div top & bottom:
+        * I.e. No form ending mend line, form does not carry through (4)
 
-## Heading and Table of Contents
-1. (On ORS 90 page) Check Top Heading:
-    * In rectangular box, width set to max line:
-    * Volume: `Volume 3`
-    * Title: `Title 10: Property Rights and Transactions`
-    * Chapter: `Chapter 90: Residential Landlord and Tenant`
-    * Edition: `Oregon Revised Statutes (2021 Edition)`
+## Table of Contents
+
 1. Scroll up to Table of Contents:
     * (Begins) ~16pt `GENERAL PROVISIONS`
     * (followed by) ~12pt `90.100 Definitions`
-    * (followed by) ~14pt ***italic `(Temporary provisions relating to COVID-19...)`***
+    * (followed by) ~12pt Note   Consumer credit...
     * (later) ~16pt `MANUFACTURED DWELLING PARKS AND MARINAS`
     * (followed by:) ~14pt not italic `(General Provisions)`
     * (TOC ends with) `90.875 Remedy for failure to give notice`
     * (followed by) closing one 2px box; opening new 2px box starting `GENERAL PROVISIONS`
+ 1. Click TOC link to 90.105; confirm internal navigation in page works.
 
+## Source Notes:
+ 1. Scroll up to bottom of 90.100
+ 1. Confirm links for 1999 onward
+ 1. In popup:
+       * Switch lookup source to none; confirm notes disappear
+       * Switch to Hein; confirm that all have Hein link
+       * Switch to both; check pre and post 1999 link.
 
-1. Source Notes:
+##Floating menu button:
+ 1. Toggle full width/reading mode back & forth - confirm expected behavior
+ 1. Toggle collapse all and expand all - confirm expected behavior
+ 1. Click `Previous Chapter`; after load `Next Chapter` 2x. Then `Previous Chapter` once more. 
 
+####
 ####
 1. (Detour) Navigate to ORS chapter 458
     * (TOC ends with)  `458.740 Project Facilitation`
@@ -79,10 +87,6 @@
     * (followed by) new box for COMMUNITY-BASED HOUSING DEVELOPMENT
     * Close tab
 
-
-1. Floating menu button:
-    * Toggle full width/reading mode back & forth - confirm expected behavior
-    * Toggle collapse all and expand all - 
 
 
         * Confirm form headings are formatted bold & heading color
