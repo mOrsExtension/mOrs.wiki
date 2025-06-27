@@ -3,6 +3,7 @@
 ## Bootup
  1. Uninstall existing version.
  1. Load Extension.
+ 1. Restart Browser.
  1. Inspect service worker (browse: `chrome://extensions/`; click `Details`; click `service worker`):
     * Seven files successfully loaded
     * userInitialData.json unpacked & user variables set
@@ -10,8 +11,8 @@
 ## Load simple chapter 
  1. In omnibox (F6) type `ors 96`; enter.
  1. Confirm navigation ('https://www.oregonlegislature.gov/bills_laws/ors/ors096.html#96')
- 1. Confirm 'Volume 3, Title 3, Chapter 96: Line and Partition Fences' & '[2023 EDITION]'
- 1. Confirm 'open & highlighted volume, title & chapter'
+ 1. Confirm 'Volume 3, Title 10, Chapter 96: Line and Partition Fences' & '[2023 EDITION]' in heading
+ 1. Confirm 'open & highlighted volume (3), title (10) & chapter (96:Line and Partition Fences)'
  1. Confirm TOC exists
  1. Confirm no error messages in service worker
 
@@ -27,11 +28,11 @@
       * false (full width)
       * false (collapse by default)
       * true (show menu button)
-      * false (show volume)
+      * false (show volume nav)
  1. Toggle each checkbox twice. For each:
       * Confirm operation changes and changes back on page
       * Confirm service worker shows "stored user data" & no errors
-  1. Keep one changed.
+ 1. Keep one changed.
  1. Close and reopen popup.
  1. Confirm that checkmark status stayed saved.
  1. Reload page (ORS 96).
@@ -40,7 +41,7 @@
 
 ## Complex chapter 
 1. In omnibox (search bar) enter `ors 90.675`
-1. Confirm correct section is aligned at top of screen under Heading and (subheading)
+1. Confirm correct section is aligned at top of screen under `MANUFACTURED DWELLING ...` and `(Ownership Change)`
 1. Confirm no errors on service worker
 1. From TOC, click `90.425`
     * Confirm navigation as expected
