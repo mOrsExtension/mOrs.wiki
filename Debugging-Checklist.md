@@ -67,7 +67,7 @@
     * Confirm text in parenthesis (`Signature of party...`) and underlines are normal/unformatted
     * Click `90.100` in form
 
-### Table of Contents
+### Table of Contents & Annotations
 1. Scroll up to Table of Contents:
     * Begins: ~16pt `GENERAL PROVISIONS`
     * Followed by: ~12pt `90.100 Definitions`
@@ -75,10 +75,16 @@
     * ...Later: ~16pt `MANUFACTURED DWELLING PARKS AND MARINAS`
     * Followed by: ~14pt not italic `(General Provisions)`
     * TOC ends: `90.875 Remedy for failure to give notice`
-    * Followed by: closing one 2px box; opening new 2px box starting `GENERAL PROVISIONS`
+    * Followed by: closing one 2px box; "Whole ORS Chapter Annotations"; then opening new 2px box starting `GENERAL PROVISIONS`
+ 1. Click on "Whole ORS Chapter Annotations" dropdown
+    * Check Court of Appeals link
+    * Check Oregon Supreme Court link
+    * Check Willamette Law link (WL)
+    * Ctrl click on link at top; confirm navigation to ORS 90 Annos
  1. Click TOC link to 90.105; confirm internal navigation in page works.
+ 1. Scroll up a bit to "90.100 Annotations" dropdown; confirm 2 bullets (as of 2024)
  1. From menu or menu button `Collapse all`
- 2. Scroll to TOC and navigate to different ORS section
+ 1. Scroll to TOC and use internal link to navigate to different ORS section
      * Confirm section automatically expands upon scroll
 
 ### Source Notes:
@@ -135,14 +141,14 @@
 
 ## Omnibox and Complicated Forms
  1. Omnibox `ors 105.124, 105.464`
-    * Should load both in two separate windows [broken in 0.93 7/3/25]
+    * Should load both in two separate windows
     * Both should be scrolled to correct pin cite.
     * Scroll down to confirm form
  1. Under popup menu > `Oregon Session Law Lookup Source` > `Ore. Legislature`
  1. Omnibox `ors 2024 c. 102`
-    * Confirm that it takes you to  
- 1. Under popup menu > `Oregon Session Law Lookup Source` > `HeinOnline`
- 1. Omnibox `ors 2023 c.549` 
-    * Confirm link works in Hein (HB 3443)
+    * Confirm that it takes you to HB 4063 (2024)
  1. Omnibox `ors 2020 ss2 c.1`
-    * Confirm special session source note link works (SB 1701)
+    * Confirm special session source note link works (SB 1701) (Won't directly work in Hein)
+ 1. Under popup menu > `Oregon Session Law Lookup Source` > `HeinOnline`
+ 1. Omnibox `ors 2023 c.549`
+    * Confirm link works in Hein (HB 3443)
